@@ -249,17 +249,35 @@ def main():
         else os.path.join(ROOT, "assets", profile.get("output", f"Bishal_Dhungana_{args.profile}.pdf"))
     )
 
-    doc = SimpleDocTemplate(
-        output_path,
-        pagesize=LETTER,
-        topMargin=0.45 * inch,
-        bottomMargin=0.45 * inch,
-        leftMargin=0.5 * inch,
-        rightMargin=0.5 * inch,
-        title=f"{data['basics']['name']} — Resume",
-    )
-    doc.build(build_story(data, profile))
-    print(f"Wrote {output_path}")
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import resume_layout  # shared ATS layout, same file as job-search-agent/scripts/resume_layout.py
+
+    spec = dict(profile)
+    if spec.get("label_override") and not spec.get("headline"):
+        spec["headline"] = spec["label_override"].replace(" — ", " | ")
+    # Show the experience: every role keeps a healthy minimum of bullets.
+    floors = [10, 10, 5, 3, 4]
+    wh = spec.get("work_highlights")
+    if wh is not None:
+        wh = {k: list(v) for k, v in wh.items()}
+        for i, job in enumerate(data["work"]):
+            cur = wh.get(str(i), [])
+            need = min(len(job["highlights"]), floors[i] if i < len(floors) else 2)
+            for j in range(len(job["highlights"])):
+                if len(cur) >= need:
+                    break
+                if j not in cur:
+                    cur.append(j)
+            wh[str(i)] = cur
+        spec["work_highlights"] = wh
+    catalog = load_project_catalog()
+    with open(output_path, "wb") as f:
+        f.write(resume_layout.render_pdf(data, spec, catalog))
+    docx_path = os.path.splitext(output_path)[0] + ".docx"
+    with open(docx_path, "wb") as f:
+        f.write(resume_layout.render_docx(data, spec, catalog))
+    print(f"Wrote {output_path} and {docx_path}")
 
 
 if __name__ == "__main__":

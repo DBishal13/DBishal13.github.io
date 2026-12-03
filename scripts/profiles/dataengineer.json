@@ -37,6 +37,7 @@
   "projects": [
     "SurgeExposure",
     "geomlint",
-    "GTFS Transit Platform"
+    "GTFS Transit Platform",
+    "HazardMCP"
   ]
 }

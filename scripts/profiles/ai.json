@@ -36,6 +36,7 @@
   "projects": [
     "wildfire-copilot",
     "geomlint",
-    "Geospatial Data Copilot"
+    "Geospatial Data Copilot",
+    "HazardMCP"
   ]
 }

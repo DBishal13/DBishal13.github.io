@@ -35,6 +35,9 @@
     ]
   },
   "projects": [
-    "3DEP LiDAR Terrain Builder"
+    "3DEP LiDAR Terrain Builder",
+    "3d-export",
+    "Road-Centerline",
+    "fflood-nep"
   ]
 }

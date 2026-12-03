@@ -36,6 +36,8 @@
   },
   "projects": [
     "SurgeExposure",
-    "wildfire-copilot"
+    "fflood-nep",
+    "wildfire-copilot",
+    "geomlint"
   ]
 }

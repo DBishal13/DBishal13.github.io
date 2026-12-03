@@ -37,6 +37,8 @@
   },
   "projects": [
     "Road-Centerline",
-    "HazardMCP"
+    "HazardMCP",
+    "SurgeExposure",
+    "fflood-nep"
   ]
 }

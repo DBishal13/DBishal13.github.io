@@ -20,7 +20,7 @@ Then open http://localhost:8000.
 - `assets/resume.json` — single, ever-growing source of truth for resume content (summary, work history, education, certifications, skills). New bootcamps/certs/skills get added here first. Mirrored by hand into the Experience/Skills/Credentials sections of `index.html`.
 - `assets/projects-curated.json` — single source of truth for the Builds section: flagship (full cards), shipped (compact grid), and working (private, generic teaser) projects. Edit this to add/reorder/re-tier projects; `index.html` renders it client-side. Also consumed by `scripts/generate_resume.py`'s Projects section and by `DBishal13/dbishal13`'s profile-README script.
 - `assets/projects.json` — auto-generated daily by `.github/workflows/update-projects.yml`; a fallback feed for public repos not yet added to `projects-curated.json`.
-- `scripts/generate_resume.py` — renders `resume.json` (+ a profile) into a resume PDF. Needs `pip install -r scripts/requirements.txt` (a local `.venv` is recommended).
+- `scripts/generate_resume.py` — renders `resume.json` (+ a profile) into a resume PDF and DOCX using `scripts/resume_layout.py` (single-column, ATS-friendly; same file as in job-search-agent). FPL roles sharing `"group"` in resume.json render as one entry. Needs `pip install -r scripts/requirements.txt` (a local `.venv` is recommended).
 - `scripts/profiles/*.json` — per-role-family tailoring configs (which skill groups, which work-highlight bullets by index, which projects) for the 2-page application resumes kept in `DBishal13/dbishal13`'s `Resume/` folder.
 
 ## Running the resume generator
