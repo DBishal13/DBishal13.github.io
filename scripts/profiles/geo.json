@@ -1,13 +1,42 @@
 {
   "output": "Bishal_Dhungana_Geo.pdf",
   "label_override": "Geospatial / GIS Applications Engineer",
-  "summary": "Geospatial professional with hands-on experience across the full GIS stack: enterprise application development, spatial database administration, geoprocessing automation, and data quality assurance for critical utility infrastructure. I build and deploy GIS applications using Esri technologies, manage enterprise geodatabases, and work hands-on with ArcGIS Utility Network for electric utility asset and network modeling.",
-  "skill_groups": ["Geospatial", "Data Engineering", "Cloud & DevOps", "Generative AI & Agentic Systems"],
+  "summary": "GIS specialist with hands-on experience across the full Esri stack: ArcGIS Pro and arcpy automation, ArcGIS Online and Enterprise services, Experience Builder, Dashboards, Field Maps and Arcade. I currently publish and maintain the hosted feature services, owner views and dashboards for a large construction program, produce map-series submittal sheets with a custom ArcGIS Pro toolbox, and build field apps for drone operations. Previously built enterprise GIS applications, PostGIS databases and storm-response web portals for a major electric utility.",
+  "skill_groups": [
+    "Geospatial",
+    "Drone & Photogrammetry",
+    "Data Engineering",
+    "Cloud & DevOps",
+    "Generative AI & Agentic Systems"
+  ],
   "work_highlights": {
-    "0": [12, 13, 5],
-    "1": [1, 4, 5],
-    "2": [0, 1],
-    "3": [2, 3]
+    "0": [
+      0,
+      7,
+      11,
+      10,
+      8,
+      13
+    ],
+    "1": [
+      12,
+      13
+    ],
+    "2": [
+      1,
+      4,
+      5
+    ],
+    "3": [
+      1
+    ],
+    "4": [
+      2,
+      3
+    ]
   },
-  "projects": ["Road-Centerline", "HazardMCP", "SurgeExposure", "fflood-nep", "3DEP LiDAR Terrain Builder", "3d-export", "GeoCoder", "GTFS Transit Platform"]
+  "projects": [
+    "Road-Centerline",
+    "HazardMCP"
+  ]
 }

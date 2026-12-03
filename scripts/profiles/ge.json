@@ -1,13 +1,40 @@
 {
   "output": "Bishal_Dhungana_GE.pdf",
   "label_override": "Geomatics Engineer — UAV, GNSS & LiDAR",
-  "summary": "Geomatics Engineer with hands-on experience in UAV mapping (FAA Part 107 certified), GNSS/GPS survey, and LiDAR point cloud processing. I currently lead QA/QC of LiDAR-derived data for electric utility infrastructure, verifying positional accuracy and processing point clouds to support pole hardening and grid resilience work. My background spans field survey, terrain modeling, and geodatabase design, from control surveys and UAV topographic mapping in Nepal to production LiDAR workflows for a major U.S. utility.",
-  "skill_groups": ["Field", "Drone & Photogrammetry", "CAD & Survey Drafting", "Geospatial", "Data Engineering", "Cloud & DevOps"],
+  "summary": "Geomatics engineer and FAA Part 107 drone pilot with hands-on experience in UAV photogrammetry, GNSS/PPK control and LiDAR point cloud processing. I currently fly and plan bi-weekly fixed-wing mapping missions over a ~3,500-acre construction site with checkpoint accuracy near 0.1 ft vertical, solve base control in OPUS and RTKLIB, and verify earthwork quantities from survey and drone surfaces. My background runs from control surveys and UAV topographic mapping in Nepal to production LiDAR QA for a major U.S. utility.",
+  "skill_groups": [
+    "Field",
+    "Drone & Photogrammetry",
+    "CAD & Survey Drafting",
+    "Geospatial",
+    "Data Engineering",
+    "Cloud & DevOps"
+  ],
   "work_highlights": {
-    "0": [13, 3, 12],
-    "1": [1, 4, 6],
-    "2": [0, 1, 2],
-    "3": [0, 2, 3]
+    "0": [
+      1,
+      2,
+      4,
+      5,
+      9
+    ],
+    "1": [
+      13,
+      3
+    ],
+    "2": [
+      1,
+      6
+    ],
+    "3": [
+      0
+    ],
+    "4": [
+      0,
+      1
+    ]
   },
-  "projects": ["3DEP LiDAR Terrain Builder", "3d-export", "Road-Centerline", "fflood-nep"]
+  "projects": [
+    "3DEP LiDAR Terrain Builder"
+  ]
 }

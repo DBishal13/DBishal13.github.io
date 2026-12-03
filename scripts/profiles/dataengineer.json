@@ -1,13 +1,42 @@
 {
   "output": "Bishal_Dhungana_DataEngineer.pdf",
   "label_override": "Data Engineer — Geospatial Specialization",
-  "summary": "Data Engineer with a geospatial specialization, building production data pipelines, cloud infrastructure, and spatial databases at utility scale. I design and maintain ETL/ELT pipelines, infrastructure-as-code frameworks, and data integration platforms handling millions of records with automated quality validation. Comfortable across the full data platform: ingestion, spatial/relational database design, API delivery, and cloud deployment.",
-  "skill_groups": ["Data Engineering", "Geospatial", "Cloud & DevOps", "Generative AI & Agentic Systems", "Software Engineering"],
+  "summary": "Data engineer with a geospatial specialization, building production pipelines, cloud infrastructure and spatial databases at utility and construction scale. I run nightly syncs that publish ~96,500 construction records to ArcGIS Online with change-only updates, guards against bad reads and automated reporting, and previously built pipelines and PostGIS schemas over 8M+ images and 65M+ annotations for a major utility. Comfortable across ingestion, spatial and relational database design, APIs, automated QA and cloud deployment on AWS and Azure.",
+  "skill_groups": [
+    "Data Engineering",
+    "Geospatial",
+    "Cloud & DevOps",
+    "Generative AI & Agentic Systems",
+    "Software Engineering"
+  ],
   "work_highlights": {
-    "0": [3, 4, 5, 6],
-    "1": [1, 4, 5],
-    "2": [1, 2],
-    "3": [2]
+    "0": [
+      0,
+      7,
+      6,
+      8,
+      9
+    ],
+    "1": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "2": [
+      1,
+      4
+    ],
+    "3": [
+      1
+    ],
+    "4": [
+      2
+    ]
   },
-  "projects": ["SurgeExposure", "geomlint", "GTFS Transit Platform", "HazardMCP", "Road-Centerline", "GeoCoder"]
+  "projects": [
+    "SurgeExposure",
+    "geomlint",
+    "GTFS Transit Platform"
+  ]
 }

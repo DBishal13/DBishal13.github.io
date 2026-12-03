@@ -6,20 +6,55 @@
     "location": "West Palm Beach, FL",
     "website": "https://dbishal13.github.io",
     "profiles": [
-      { "network": "LinkedIn", "url": "https://www.linkedin.com/in/dbishal" },
-      { "network": "GitHub", "url": "https://github.com/DBishal13" },
-      { "network": "ORCID", "url": "https://orcid.org/0000-0003-4514-9215" },
-      { "network": "Google Scholar", "url": "https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ" }
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/dbishal"
+      },
+      {
+        "network": "GitHub",
+        "url": "https://github.com/DBishal13"
+      },
+      {
+        "network": "ORCID",
+        "url": "https://orcid.org/0000-0003-4514-9215"
+      },
+      {
+        "network": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=Lhv0gcEAAAAJ"
+      }
     ]
   },
-  "summary": "Data scientist and geospatial engineer with 5+ years building production ML systems, cloud data platforms, and enterprise GIS applications for critical utility infrastructure. At Florida Power & Light, built and automated cloud data pipelines and data integration platforms (AWS, Databricks, PostGIS), trained and deployed computer vision models to production, and built the geospatial applications and visualization tooling, including ArcGIS Experience Builder, Dashboards, and Streamlit/Power BI, used for real-time infrastructure monitoring and disaster response. Background spans data engineering, applied AI/ML, geospatial systems, and cloud automation for a major U.S. utility. Available immediately.",
+  "summary": "GIS specialist, drone pilot and geospatial data scientist with 5+ years building production GIS, ML and data systems for critical infrastructure. Now building the drone mapping, web GIS and quantity QA tooling for a large reservoir construction program: FAA Part 107 photogrammetry with survey-grade accuracy, ArcGIS Online services and dashboards, and automated checks that catch quantity errors before they reach pay or submittals. Previously at Florida Power & Light, trained and deployed computer vision models to production on AWS, built cloud data pipelines over 8M+ images, and delivered LiDAR QA and web GIS apps for grid resilience and storm response.",
   "work": [
+    {
+      "company": "Smart Infra Tech",
+      "title": "GIS Specialist and Drone Pilot (FAA Part 107)",
+      "location": "Florida",
+      "startDate": "2026-10",
+      "endDate": null,
+      "highlights": [
+        "Build the drone mapping, web GIS, survey and quantity QA tooling behind construction monitoring for a large reservoir and embankment construction program: about 15 tools in Python, C#/.NET, TypeScript and Rust with ~690 automated tests.",
+        "Fly and plan bi-weekly fixed-wing VTOL photogrammetry missions (61 MP, PPK) over ~3,500 acres as a named FAA Part 107 pilot on the project's flight authorizations; planned an 11,254-acre, 19-mission full-site campaign with 134 ground control and check targets.",
+        "Wrote a drone-pipeline CLI (~7,700 lines of Python, 52 tests) that turns an emailed area request into flight plans, GCP layouts, survey crew packages and QA reports; its surveyed-GCP check caught 30 of 38 targets set 26 to 928 ft from the requested spots before processing.",
+        "Built a pre-upload target check (RTKLIB PPK, camera projection with boresight refit, contrast scoring) that predicts which ground targets Pix4D will detect in each photo; 10 of 10 correct in its first field test.",
+        "Hold checkpoint accuracy near 0.1 ft vertical: solved base stations in NGS OPUS and cross-checked them in RTKLIB against CORS, then traced a consistent +2.3 ft height offset to the vendor's cloud processing (ruling out base, geoid and PPK) and escalated it with a technical write-up and a 16-report comparison workbook.",
+        "Process point clouds and rasters with PDAL and GDAL (64M-point ground-classified LAZ, 0.25 ft DSM, DTM, contours, a 74,000 x 63,000 px orthomosaic COG); benchmarked OpenDroneMap settings (up to 6x faster) and scoped in-house processing, comparing workstation and Azure GPU cost per flight.",
+        "Benchmarked COPC against 3D Tiles on a 364M-point cloud for the company's drone data platform: one file instead of 69,000, 70% less storage, lossless on every point; found a 3.28x vertical exaggeration bug for US-feet point clouds in production.",
+        "Built a nightly sync that publishes the company's construction-monitoring platform to ArcGIS Online: 8 hosted feature services, ~96,500 records, read-only owner views and row-level access through filtered views and group sharing; runs without arcpy on Windows or Linux, with Teams alerts and Excel run reports through Power Automate (98 tests).",
+        "Lead daily embankment placement QA with a Python tool (~6,200 lines) that checks every surveyed lift against the typical section for location, thickness and quantity; flagged 212 wrong records in one day, and publishes results to ArcGIS Online, an ArcGIS Dashboard and a generated Power BI report twice a day.",
+        "Verify monthly earthwork quantities with a Python TIN volume engine that reproduced CAD month-end lines to 0.01 CY; caught a 61 CY pay-item double count, ~60 ac of double-counted borrow pit area and an estimated 25,000 to 50,000 CY of fill at risk of being counted twice, and preserved 129,869 CY of QC records after an upload deleted them.",
+        "Produce Geological Foundation Map submittal sheets with an arcpy toolkit and a 7-tool ArcGIS Pro toolbox (map series, QA, packaging; 60 tests); issued 7 sheets with an automated document-vault sync tracking 919 files by checksum and Power Automate review and issue emails.",
+        "Built ArcGIS Experience Builder apps and dashboards from code (19 web maps, Arcade KPI cards, a 3D web scene) and dashkit, a generator that builds a complete ArcGIS Online dashboard from one spec file (59 tests).",
+        "Built survey and CAD tooling: one code library (384 codes) that generates the Trimble FXL library and Civil 3D description keys, a field-shot splitter in Python and TypeScript (329 tests), and a C#/.NET Civil 3D plugin over PostgreSQL/PostGIS.",
+        "Built SiteTrack, which measures cut and fill from repeat LiDAR and orthophotos against a USGS 3DEP baseline (~0.1 ft agreement on stable ground), and an offline ArcGIS Field Maps web map of drive routes and 21 optimized launch spots (least-cost routing and set cover)."
+      ]
+    },
     {
       "company": "Florida Power & Light - Contract",
       "title": "Data Scientist (Geospatial & AI)",
       "location": "West Palm Beach, FL",
       "startDate": "2025-04",
-      "endDate": "2026-08",
+      "endDate": "2026-07",
       "highlights": [
         "Defined ML scope and technical specs as data scientist/supporting product owner for a multi-million-dollar AI vendor engagement; authored RFP technical requirements and served as technical SME through development and benchmarking.",
         "Built and deployed an overhead switch-state (open/closed) classification model, training it locally then migrating to AWS (ECR, SageMaker) for production inference.",
@@ -53,7 +88,7 @@
         "Built a Python tool (CLI and ArcGIS toolbox) for utility pole clearance measurement, converting LiDAR formats and performing 3D point cloud measurements to populate feature attributes, cutting project time from days to minutes.",
         "Managed PostgreSQL/PostGIS databases, optimized Cloud-Optimized GeoTIFFs, and automated QA workflows in FME, ArcPy, and Model Builder to streamline data storage and validation.",
         "Built a FastAPI sidecar for heavier geoprocessing and format conversion.",
-        "Built a suite of LiDAR-based transmission corridor tools: clearance and right-of-way mapping (GeoPandas, pykml, ArcPy); a point-cloud classification tool extracting pole height, length, top/bottom diameter, tilt, wire span, and communication attachment points, used on a Key West fiber attachment project and exported as visualized KML; a CLI for vegetation-density classification (low/medium/high) supporting vegetation management at FPL's Turkey Point nuclear site; and a terrain-model generation CLI (GDAL, PDAL, GeoPandas) built against corridor LiDAR."
+        "Built a suite of LiDAR-based distribution corridor tools: clearance and right-of-way mapping (GeoPandas, pykml, ArcPy); a point-cloud classification tool extracting pole height, length, top/bottom diameter, tilt, wire span, and communication attachment points, used on a Key West fiber attachment project and exported as visualized KML; a CLI for vegetation-density classification (low/medium/high) supporting vegetation management at FPL's Turkey Point nuclear site; and a terrain-model generation CLI (GDAL, PDAL, GeoPandas) built against corridor LiDAR."
       ]
     },
     {
@@ -135,15 +170,138 @@
     }
   ],
   "skills": {
-    "Machine Learning & Computer Vision": ["PyTorch", "TensorFlow/Keras", "Ultralytics", "Roboflow", "YOLO", "RT-DETR", "Detectron2", "Faster/Mask R-CNN", "EfficientDet", "DETR", "MMDetection", "ResNet", "XGBoost", "OpenCV", "ONNX"],
-    "Generative AI & Agentic Systems": ["LangChain", "LangGraph", "RAG", "Model Context Protocol", "FastMCP", "Vector Databases", "Ollama", "Chroma", "Hugging Face Transformers"],
-    "Data Engineering": ["Python", "SQL", "ETL/ELT Pipelines", "PySpark", "DuckDB", "Databricks", "Data Lakes", "Parquet"],
-    "Geospatial": ["ArcGIS Pro / Enterprise / Online", "Utility Network", "PostGIS", "DuckDB Spatial", "GDAL", "PDAL", "GeoPandas", "Shapely", "PyProj", "LiDAR / Point Cloud", "Global Mapper", "LAStools", "Overture Maps", "Cloud-Optimized GeoTIFF", "Folium", "FME"],
-    "Drone & Photogrammetry": ["Pix4D", "DroneDeploy", "Agisoft Metashape", "Orthomosaic Generation", "Point Cloud Processing"],
-    "CAD & Survey Drafting": ["AutoCAD", "AutoCAD Civil 3D"],
-    "Cloud & DevOps": ["AWS Lambda", "S3", "SageMaker", "ECR / ECS", "AWS CDK", "Docker", "IAM", "VPC / Network Security", "CI/CD"],
-    "Software Engineering": ["JavaScript / TypeScript", "R", "FastAPI", "React", "Streamlit", "Power BI"],
-    "Field": ["GNSS / GPS Survey", "UAV Survey (FAA Part 107)", "Differential GNSS", "Total Station and Leveling Survey", "Geodatabase Design"]
+    "Machine Learning & Computer Vision": [
+      "PyTorch",
+      "TensorFlow/Keras",
+      "Ultralytics",
+      "Roboflow",
+      "YOLO",
+      "RT-DETR",
+      "Detectron2",
+      "Faster/Mask R-CNN",
+      "EfficientDet",
+      "DETR",
+      "MMDetection",
+      "ResNet",
+      "XGBoost",
+      "OpenCV",
+      "ONNX"
+    ],
+    "Generative AI & Agentic Systems": [
+      "LangChain",
+      "LangGraph",
+      "RAG",
+      "Model Context Protocol",
+      "FastMCP",
+      "Vector Databases",
+      "Ollama",
+      "Chroma",
+      "Hugging Face Transformers"
+    ],
+    "Data Engineering": [
+      "Python",
+      "SQL",
+      "ETL/ELT Pipelines",
+      "PySpark",
+      "DuckDB",
+      "Databricks",
+      "Data Lakes",
+      "Parquet",
+      "PostgreSQL / MySQL"
+    ],
+    "Geospatial": [
+      "ArcGIS Pro / Enterprise / Online",
+      "Utility Network",
+      "PostGIS",
+      "DuckDB Spatial",
+      "GDAL",
+      "PDAL",
+      "GeoPandas",
+      "Shapely",
+      "PyProj",
+      "LiDAR / Point Cloud",
+      "Global Mapper",
+      "LAStools",
+      "Overture Maps",
+      "Cloud-Optimized GeoTIFF",
+      "Folium",
+      "FME",
+      "arcpy",
+      "ArcGIS API for Python",
+      "Experience Builder",
+      "ArcGIS Dashboards",
+      "Field Maps",
+      "Arcade",
+      "MapLibre",
+      "COPC",
+      "USGS 3DEP"
+    ],
+    "Drone & Photogrammetry": [
+      "Pix4D",
+      "DroneDeploy",
+      "Agisoft Metashape",
+      "Orthomosaic Generation",
+      "Point Cloud Processing",
+      "Wingtra (WingtraPilot / WingtraCloud)",
+      "OpenDroneMap / OpenSfM",
+      "RTKLIB PPK",
+      "NGS OPUS / NOAA CORS",
+      "GCP and Flight Planning",
+      "DSM / DTM Generation"
+    ],
+    "CAD & Survey Drafting": [
+      "AutoCAD",
+      "AutoCAD Civil 3D",
+      "Civil 3D API (C#/.NET)",
+      "Trimble FXL / T02",
+      "LandXML",
+      "TIN Volumes and Pay Quantities"
+    ],
+    "Cloud & DevOps": [
+      "AWS Lambda",
+      "S3",
+      "SageMaker",
+      "ECR / ECS",
+      "AWS CDK",
+      "Docker",
+      "IAM",
+      "VPC / Network Security",
+      "CI/CD",
+      "Azure",
+      "Linux systemd"
+    ],
+    "Software Engineering": [
+      "JavaScript / TypeScript",
+      "R",
+      "FastAPI",
+      "React",
+      "Streamlit",
+      "Power BI",
+      "C# / .NET",
+      "Rust",
+      "Node.js",
+      "PowerShell",
+      "pytest",
+      "Power Automate"
+    ],
+    "Field": [
+      "GNSS / GPS Survey",
+      "UAV Survey (FAA Part 107)",
+      "Differential GNSS",
+      "Total Station and Leveling Survey",
+      "Geodatabase Design"
+    ]
   },
-  "selected_projects": ["SurgeExposure", "fflood-nep", "wildfire-copilot", "geomlint", "Geospatial Data Copilot", "HazardMCP", "Road-Centerline", "3DEP LiDAR Terrain Builder", "GeoCoder", "Databricks AI Capstone"]
+  "selected_projects": [
+    "SurgeExposure",
+    "fflood-nep",
+    "wildfire-copilot",
+    "geomlint",
+    "Geospatial Data Copilot",
+    "HazardMCP",
+    "Road-Centerline",
+    "3DEP LiDAR Terrain Builder",
+    "GeoCoder",
+    "Databricks AI Capstone"
+  ]
 }
