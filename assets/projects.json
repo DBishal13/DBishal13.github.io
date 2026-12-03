@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:49:38.583247Z",
+  "generated_at": "2026-12-03T15:53:49.409666Z",
   "repos": [
     {
       "name": "groundtruth",
@@ -17,7 +17,7 @@
       "homepage": "https://dbishal13.github.io/surge-exposure/",
       "language": "Python",
       "pushed_at": "2026-11-05T23:06:24Z",
-      "stars": 5
+      "stars": 6
     },
     {
       "name": "hazard-mcp",
