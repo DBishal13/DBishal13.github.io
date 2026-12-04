@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-03T15:53:49.409666Z",
+  "generated_at": "2026-12-04T21:29:52.072745Z",
   "repos": [
+    {
+      "name": "surge-exposure",
+      "description": "A reproducible data-engineering pipeline that ingests NOAA National Storm Surge Risk (MEOW/MOM) layers and NOAA NWPS flood-inundation polygons, overlays them against building/infrastructure footprints from Overture Maps (GeoParquet), and produces per-asset exposure scores plus an interactive map and an API endpoint. Optionally enriched with FEMA NF",
+      "url": "https://github.com/DBishal13/surge-exposure",
+      "homepage": "https://dbishal13.github.io/surge-exposure/",
+      "language": "Python",
+      "pushed_at": "2026-12-04T14:53:10Z",
+      "stars": 6
+    },
     {
       "name": "groundtruth",
       "description": "LangGraph for GIS \u2014 a model-agnostic validation layer that catches an LLM's bad CRS, geometry, and topology before it reaches your GIS pipeline.",
@@ -9,15 +18,6 @@
       "language": "TypeScript",
       "pushed_at": "2026-11-10T21:30:11Z",
       "stars": 0
-    },
-    {
-      "name": "surge-exposure",
-      "description": "A reproducible data-engineering pipeline that ingests NOAA National Storm Surge Risk (MEOW/MOM) layers and NOAA NWPS flood-inundation polygons, overlays them against building/infrastructure footprints from Overture Maps (GeoParquet), and produces per-asset exposure scores plus an interactive map and an API endpoint. Optionally enriched with FEMA NF",
-      "url": "https://github.com/DBishal13/surge-exposure",
-      "homepage": "https://dbishal13.github.io/surge-exposure/",
-      "language": "Python",
-      "pushed_at": "2026-11-05T23:06:24Z",
-      "stars": 6
     },
     {
       "name": "hazard-mcp",
