@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:20:27.497107Z",
+  "generated_at": "2026-12-26T18:08:27.502245Z",
   "repos": [
     {
       "name": "surge-exposure",
@@ -206,7 +206,7 @@
       "homepage": "https://dbishal13.github.io/geospatial-data-copilot/",
       "language": "Python",
       "pushed_at": "2026-07-22T16:21:39Z",
-      "stars": 2
+      "stars": 3
     },
     {
       "name": "conversational-ai-assistant",
