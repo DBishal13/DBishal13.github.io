@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-27T18:29:39.132455Z",
+  "generated_at": "2026-12-28T23:24:03.595718Z",
   "repos": [
+    {
+      "name": "floodsite",
+      "description": "Generate DEM, DSM, hillshade, slope, aspect, and contour products from USGS 3D Elevation Program (3DEP) lidar for a user-defined area of interest (AOI).",
+      "url": "https://github.com/DBishal13/floodsite",
+      "homepage": "https://dbishal13.github.io/floodsite/",
+      "language": "Jupyter Notebook",
+      "pushed_at": "2026-12-28T22:41:42Z",
+      "stars": 0
+    },
     {
       "name": "surge-exposure",
       "description": "A reproducible data-engineering pipeline that ingests NOAA National Storm Surge Risk (MEOW/MOM) layers and NOAA NWPS flood-inundation polygons, overlays them against building/infrastructure footprints from Overture Maps (GeoParquet), and produces per-asset exposure scores plus an interactive map and an API endpoint. Optionally enriched with FEMA NF",
@@ -188,15 +197,6 @@
       "homepage": "https://dbishal13.github.io/GeoCoder/",
       "language": "Jupyter Notebook",
       "pushed_at": "2026-07-27T21:19:55Z",
-      "stars": 0
-    },
-    {
-      "name": "3DEP-Lidar-Terrain-Builder",
-      "description": "Generate DEM, DSM, hillshade, slope, aspect, and contour products from USGS 3D Elevation Program (3DEP) lidar for a user-defined area of interest (AOI).",
-      "url": "https://github.com/DBishal13/3DEP-Lidar-Terrain-Builder",
-      "homepage": null,
-      "language": "Jupyter Notebook",
-      "pushed_at": "2026-07-27T21:09:40Z",
       "stars": 0
     },
     {
